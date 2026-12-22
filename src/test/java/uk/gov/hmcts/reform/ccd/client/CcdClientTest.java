@@ -59,6 +59,7 @@ class CcdClientTest {
 
         assertThat(caseData.getJurisdiction()).isEqualTo("JURISDICTION");
         assertThat(caseData.getLastModified()).isEqualTo(DATE_TIME);
+        assertThat(caseData.getLastStateModifiedDate()).isEqualTo(DATE_TIME);
         assertThat(caseData.getCreatedDate()).isEqualTo(DATE_TIME);
         assertThat(caseData.getState()).isEqualTo("SOME_STATE");
         assertThat(caseData.getCaseTypeId()).isEqualTo("someCaseType");
@@ -87,6 +88,7 @@ class CcdClientTest {
         CaseDetails caseDetails = startEvent.getCaseDetails();
         assertThat(caseDetails.getCaseTypeId()).isEqualTo(CASE_TYPE_ID);
         assertThat(caseDetails.getLastModified()).isEqualTo(DATE_TIME);
+        assertThat(caseDetails.getLastStateModifiedDate()).isEqualTo(DATE_TIME);
         assertThat(caseDetails.getCreatedDate()).isEqualTo(DATE_TIME);
         assertThat(caseDetails.getState()).isEqualTo("SOME_STATE");
         assertThat(caseDetails.getId()).isEqualTo(1234L);

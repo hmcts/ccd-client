@@ -33,6 +33,9 @@ public class CaseDetails {
     @JsonAlias("last_modified_on")
     private LocalDateTime lastModified;
 
+    @JsonProperty("last_state_modified_date")
+    private LocalDateTime lastStateModifiedDate;
+
     private String state;
 
     @JsonProperty("locked_by_user_id")
